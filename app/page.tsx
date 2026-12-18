@@ -485,11 +485,11 @@ export default function Home() {
         </motion.div>
         <motion.div animate={{ y: [0, -20, 0], x: [0, -10, 0] }} transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 1 }} className="absolute top-[65%] left-[5%] md:left-[20%] z-20 pointer-events-none">
           <MousePointer2 className="w-6 h-6 text-white fill-white/20 -rotate-12 drop-shadow-md" />
-          <div className="bg-black/30 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full font-medium mt-1 ml-4 shadow-xl border border-white/20">Content Strategist</div>
+          <div className="bg-black/30 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full font-medium mt-1 ml-4 shadow-xl border border-white/20">Content Production</div>
         </motion.div>
         <motion.div animate={{ y: [0, -18, 0], x: [0, 12, 0] }} transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }} className="absolute top-[35%] right-[30%] md:right-[25%] z-20 pointer-events-none">
           <MousePointer2 className="w-6 h-6 text-white fill-white/20 -rotate-12 drop-shadow-md" />
-          <div className="bg-black/30 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full font-medium mt-1 ml-4 shadow-xl border border-white/20">Digital Creator</div>
+          <div className="bg-black/30 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full font-medium mt-1 ml-4 shadow-xl border border-white/20">Visual Designer</div>
         </motion.div>
 
         <div className="absolute bottom-[-2vh] w-full z-10 overflow-hidden cursor-pointer" onMouseEnter={() => speedRef.current = 0.008} onMouseLeave={() => speedRef.current = 0.03} onTouchStart={() => speedRef.current = 0.008} onTouchEnd={() => speedRef.current = 0.03}>
@@ -550,16 +550,16 @@ export default function Home() {
 
         <div ref={horizontalScrollRef} className="flex h-full w-[400vw] relative z-10">
           
-          {/* PANEL 1: Pengenalan & Judul */}
+              {/* PANEL 1: Pengenalan & Judul */}
           <div className="horizontal-panel w-screen h-full shrink-0 relative flex items-center">
-            <div className="absolute left-10 md:left-24 top-1/4 z-20 max-w-2xl">
-              <h2 className="text-5xl md:text-8xl font-serif tracking-tight leading-none text-[#333] mb-8">About <br/> Me</h2>
-              <p className="text-xl md:text-2xl font-light text-gray-600 leading-relaxed max-w-lg">
+            <div className="absolute left-6 right-6 md:right-auto md:left-24 top-[14%] md:top-1/4 z-20 max-w-2xl">
+              <h2 className="text-5xl md:text-8xl font-serif tracking-tight leading-none text-[#333] mb-4 md:mb-8">About <br/> Me</h2>
+              <p className="text-lg md:text-2xl font-light text-gray-600 leading-relaxed max-w-lg">
                 I help companies and individuals build strong digital presence with tailor-made solutions. With each project, I push my work to new horizons, always putting quality first.
               </p>
             </div>
             
-            <div className="absolute left-10 md:left-[55%] bottom-[15%] w-[250px] md:w-[350px] aspect-square bg-gray-300 p-2 shadow-2xl z-10">
+                <div className="absolute left-6 md:left-[55%] bottom-[8%] md:bottom-[15%] w-[210px] md:w-[350px] aspect-square bg-gray-300 p-2 shadow-2xl z-10">
               <img src="/elgari1.webp" alt="Creative Space" className="w-full h-full object-cover" />
             </div>
             <div className="absolute right-10 md:right-[5%] top-[15%] w-[200px] md:w-[280px] aspect-[3/4] bg-gray-200 shadow-xl hidden md:block">
@@ -603,21 +603,21 @@ export default function Home() {
           </div>
 
           {/* PANEL 4: Layanan 03 - The Full Package */}
-          <div className="horizontal-panel w-screen h-full shrink-0 relative flex items-center justify-center px-10">
+          <div className="horizontal-panel w-screen h-full shrink-0 relative flex flex-col md:flex-row items-center justify-center gap-6 md:gap-0 px-6 md:px-10">
             <div className="absolute top-[10%] left-5 md:left-[10%] w-[250px] md:w-[350px] aspect-[16/9] bg-gray-200 shadow-xl hidden md:block">
               <img src="/elgari7.webp" alt="Full Package 1" className="w-full h-full object-cover" />
             </div>
             
-            <div className="z-20 max-w-2xl text-center bg-[#F0F0EE]/80 backdrop-blur-sm p-8 rounded-3xl">
+            <div className="z-20 max-w-2xl text-center bg-[#F0F0EE]/80 backdrop-blur-sm p-6 md:p-8 rounded-3xl">
               <p className="text-sm font-bold text-gray-400 mb-2 tracking-widest">03</p>
-              <h3 className="text-3xl md:text-5xl font-serif mb-6 text-[#333]">The Full Package</h3>
-              <p className="text-lg md:text-2xl font-light text-gray-600 leading-relaxed mb-8">
+              <h3 className="text-3xl md:text-5xl font-serif mb-4 md:mb-6 text-[#333]">The Full Package</h3>
+              <p className="text-lg md:text-2xl font-light text-gray-600 leading-relaxed mb-6 md:mb-8">
                 A complete creative process from concept to implementation, that's what makes my approach stand out. My great sense for visual storytelling and strategic thinking enables me to create kick-ass projects.
               </p>
               <h3 className="text-xl md:text-3xl font-serif italic text-[#4A4B42]">"It doesn't matter where you start, it's how you progress from there."</h3>
             </div>
 
-            <div className="absolute bottom-[20%] left-10 md:left-[20%] w-[120px] md:w-[180px] aspect-square bg-gray-300 p-2 shadow-2xl z-20">
+            <div className="relative md:absolute md:bottom-[20%] md:left-[20%] w-[120px] md:w-[180px] aspect-square bg-gray-300 p-2 shadow-2xl z-20 shrink-0">
               <img src="/elgari8.webp" alt="Full Package 2" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300" />
             </div>
             <div className="absolute top-[25%] right-10 md:right-[15%] w-[150px] md:w-[280px] aspect-[4/5] bg-gray-400 shadow-lg hidden md:block z-10">
